@@ -96,6 +96,12 @@ For the original MXNet implementation of ST-MetaNet see the
 > Zheyi Pan, Yuxuan Liang, Weifeng Wang, Yong Yu, Yu Zheng, Junbo Zhang. Urban Traffic Prediction
 > from Spatio-Temporal Data Using Deep Meta Learning. KDD'19.
 
+## Meet the author
+
+Built by **Yue Li**, a researcher in urban data science and AI at the University of Cambridge. Papers, code, talks and demos are collected at **[yueli.dev](https://yueli.dev)**.
+
+Project page: [yueli.dev/projects/gated-gat](https://yueli.dev/projects/gated-gat/)
+
 ## License
 
 MIT. See `LICENSE`.
